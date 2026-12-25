@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" role="img" aria-labelledby="t">
+<title id="t">Nandana Tyo, fullstack engineer, backend-leaning</title>
+<rect width="1100" height="300" rx="14" fill="#f3f6f5"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="60" y="142" font-size="60" font-weight="700" fill="#14212b">Nandana Tyo</text>
+<text x="62" y="188" font-size="25" fill="#50616d">Fullstack engineer, backend-leaning</text>
+</g>
+<rect x="62" y="216" width="56" height="4" rx="2" fill="#0b7a66"/>
+<g fill="none" stroke="#a9b8bf" stroke-width="2"><path d="M890 80V132"/><path d="M872 168L818 220"/><path d="M908 168L962 220"/></g>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" text-anchor="middle">
+<rect x="825" y="44" width="130" height="36" rx="8" fill="#f3f6f5" stroke="#a9b8bf" stroke-width="2"/><text x="890" y="68" fill="#14212b">client</text>
+<rect x="825" y="132" width="130" height="36" rx="8" fill="#0b7a66" stroke="#0b7a66" stroke-width="2"/><text x="890" y="156" fill="#f3f6f5" font-weight="700">API</text>
+<rect x="735" y="220" width="130" height="36" rx="8" fill="#f3f6f5" stroke="#a9b8bf" stroke-width="2"/><text x="800" y="244" fill="#14212b">PostgreSQL</text>
+<rect x="915" y="220" width="130" height="36" rx="8" fill="#f3f6f5" stroke="#a9b8bf" stroke-width="2"/><text x="980" y="244" fill="#14212b">Redis</text>
+</g>
+</svg>
